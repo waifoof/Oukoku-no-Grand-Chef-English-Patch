@@ -41,7 +41,7 @@ NAMES USED
 TWO PATCHES - PICK ONE (both apply to the original Japanese .bin)
 - "Oukoku no Grand Chef (English).zip"  (CRC32 6F5ACD57)
   All on-screen text in English. No code changes. Dialogue is spoken Japanese.
-- "Oukoku no Grand Chef (English + Subtitles).zip"  (CRC32 6D08EEB3)
+- "Oukoku no Grand Chef (English + Subtitles).zip"  (CRC32 0A1C5C09)
   Everything above PLUS English subtitles for 3,577 spoken lines (story
   scenes, shops, cooking, townsfolk) and the opening movie. This adds a small
   code patch to the game.
@@ -139,6 +139,8 @@ CHANGES IN THIS VERSION
   it. All 108 door signs and all 34 choice menus were checked in-game.
 - The finished-dish result screen was checked in-game for all 37 dishes
   (English dish names, the Japanese name line translated, prize money).
+- Opening movie: added the missing subtitle where the chef calls his butler
+  ("Mm. Muse.") just before "As you wish."
 - Item names polished: every item name in the inventory now uses the same
   size, left alignment, baseline and outline colour (some were centred, squashed
   or had a heavier outline before). Names now sit a few pixels in from the edge

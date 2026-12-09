@@ -27,7 +27,7 @@ Get the patches from the [Releases](../../releases) page. There are two; pick on
 3. Copy the game's `.cue`, give it the same name as the new `.bin`, and change the `FILE` line inside it to the new `.bin` name.
 4. Load the `.cue` in a 3DO emulator, such as RetroArch with the Opera core.
 
-Patched CRC32 values: English `6F5ACD57`, English + Subtitles `6D08EEB3`.
+Patched CRC32 values: English `6F5ACD57`, English + Subtitles `0A1C5C09`.
 
 ## What's translated
 

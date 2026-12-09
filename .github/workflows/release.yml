@@ -18,8 +18,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0
-          name: v1.0
+          tag_name: v1.1
+          name: v1.1
           body_path: .github/release-notes.md
           make_latest: true
           files: |
