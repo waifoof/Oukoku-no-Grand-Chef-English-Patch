@@ -1,0 +1,28 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "patches/**"
+      - ".github/release-notes.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0
+          name: v1.0
+          body_path: .github/release-notes.md
+          make_latest: true
+          files: |
+            patches/Oukoku no Grand Chef (English + Subtitles).zip
+            patches/Oukoku no Grand Chef (English).zip
+            patches/README (English patch).txt
