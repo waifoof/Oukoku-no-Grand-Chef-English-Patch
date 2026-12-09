@@ -4,6 +4,8 @@ An English translation of **王国のグランシェフ (Oukoku no Grand Chef)**
 
 Every piece of on-screen text is in English, and an optional build adds English subtitles for the spoken dialogue.
 
+![Title screen](screenshots/title.png)
+
 ![Story scene](screenshots/story-cathedral.png) ![Promotion](screenshots/story-promotion.png)
 ![Cooking result](screenshots/dish-result.png) ![Choice menu](screenshots/holy-water-menu.png)
 ![Door sign](screenshots/sign.png) ![Recipe obtained](screenshots/recipe-obtained.png)
