@@ -70,3 +70,7 @@ The patch hasn't been tried on real 3DO hardware yet. If you play it on a consol
 ## Reporting problems
 
 Please open an [issue](../../issues) with a screenshot and roughly where you were in the game.
+
+## Support
+
+If you'd like to support my work, you can [buy me a coffee on Ko-fi](https://ko-fi.com/waifoof). It's completely optional: everything here stays free.
